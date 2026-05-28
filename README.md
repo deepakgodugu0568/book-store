@@ -104,4 +104,4 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 This project is licensed under the MIT License.
 
 ---
-*Developed with ❤️ by [Kandadi Charan Tej](https://github.com/KandadiCharanTej)*
+*Developed by [deepak godugu ](https://github.com/deepakgodugu0568)*
